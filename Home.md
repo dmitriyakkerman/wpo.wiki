@@ -36,3 +36,9 @@ Open the "Performance" tab in DevTools, enable emulation of a slow CPU (you can 
 Expand the "Main" section and find the tasks marked with shading - they block the main thread the most and greatly interfere with the rendering of the page.
 
 ![](https://pbs.twimg.com/media/EwTr_p-WQAkMTIV?format=png&name=large)
+
+In most cases, the call chains that you will see inside these tasks refer to blocks that do not appear in the first viewport at all.
+
+Just make their code run only when the user scrolls to related elements. For example using the IntersectionObserver API
+
+![](https://pbs.twimg.com/media/EwTwsrAXIAIYPem?format=jpg&name=large)
