@@ -15,7 +15,7 @@ The download chronology for most sites looks like this: the browser downloads an
 
 So you can speed up the appearance of the text by shortening the chain of critical requests, "telling" the browser about the font at the stage of parsing the page itself. The font download will start earlier and the text will appear on the screen faster.
 
-![](https://pbs.twimg.com/media/EwsJGSxXIAMni2c?format=jpg&name=small)
+![](https://pbs.twimg.com/media/EwsJGSxXIAMni2c?format=jpg&name=large)
 
 Fortunately, there is a font-display CSS property that can be used to tell the browser to display text in a different font (from the font-family chain) while the font file is downloading.
 
