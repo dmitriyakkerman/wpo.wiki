@@ -106,3 +106,6 @@ Decoration images:
 - alt=""
 - role="presentation"
 - aria-hidden="true"
+
+Svg images:
+- role="img"
