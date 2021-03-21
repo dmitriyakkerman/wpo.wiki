@@ -76,3 +76,6 @@ For the visible part, create the skeleton (the thing as in the picture) and inli
 
 If you use a skeleton rather than a spinner, then it seems to users that the page loads faster:
 [https://uxdesign.cc/what-you-should-know-about-skeleton-screens-a820c45a571a](https://uxdesign.cc/what-you-should-know-about-skeleton-screens-a820c45a571a)
+
+![](https://pbs.twimg.com/media/Ew_YYDrW8AAC3si?format=jpg&name=900x900)
+
