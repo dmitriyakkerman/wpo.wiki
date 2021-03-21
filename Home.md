@@ -42,3 +42,34 @@ In most cases, the call chains that you will see inside these tasks refer to blo
 Just make their code run only when the user scrolls to related elements. For example using the IntersectionObserver API
 
 ![](https://pbs.twimg.com/media/EwTwsrAXIAIYPem?format=jpg&name=large)
+
+## Page loading and rendering
+
+[How browser renders page](https://developers.google.com/web/fundamentals/performance/critical-rendering-path/render-tree-construction)
+
+Connect scripts with async / defer, and check the DOMContentLoaded event in them
+
+The user, entering the page, sees only some part of it. It is important to make sure that this visible part is displayed as quickly as possible. To do this, you can select the styles required for rendering the first screen and inline them. Webpack plugin:
+
+[https://github.com/GoogleChromeLabs/critters](https://github.com/GoogleChromeLabs/critters)
+
+Applying critical css will have a positive effect on metrics, for example, Largest contentful paint
+
+Content metrics (Largest contentful paint / First meaningful paint) are also influenced by how fonts are connected and used.
+
+A little more about fonts:
+- the woff2 format is sufficient in most cases (https://caniuse.com/?search=woff2);
+- connect the font with preload;
+- use font-display: swap;
+
+![](https://pbs.twimg.com/media/Ew7pPkaXMAMZqUf?format=jpg&name=large)
+
+About images:
+- specify width / height, so the browser will reserve space for pictures in advance
+- for content images - loading = "lazy" attribute ([https://caniuse.com/loading-lazy-attr](https://caniuse.com/loading-lazy-attr)) for native scrolling loading (polyfill: [https://github.com/mfranzke/loading-attribute-polyfill](https://github.com/mfranzke/loading-attribute-polyfill))
+
+Preloading:
+
+For the visible part, скуфеу the skeleton (the thing as in the picture) and inline its styles in <style>.
+
+![](https://pbs.twimg.com/media/Ew_QCCPWQAE0hon?format=jpg&name=small)
