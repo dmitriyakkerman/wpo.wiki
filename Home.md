@@ -70,6 +70,6 @@ About images:
 
 Preloading:
 
-For the visible part, скуфеу the skeleton (the thing as in the picture) and inline its styles in <style>.
+For the visible part, create the skeleton (the thing as in the picture) and inline its styles in <style>.
 
 ![](https://pbs.twimg.com/media/Ew_QCCPWQAE0hon?format=jpg&name=small)
