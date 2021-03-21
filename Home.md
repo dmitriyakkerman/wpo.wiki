@@ -17,4 +17,6 @@ So you can speed up the appearance of the text by shortening the chain of critic
 
 ![](https://pbs.twimg.com/media/EwsJGSxXIAMni2c?format=jpg&name=small)
 
+Fortunately, there is a font-display CSS property that can be used to tell the browser to display text in a different font (from the font-family chain) while the font file is downloading.
 
+![](https://pbs.twimg.com/media/EwsJci2WUAMN3YT?format=jpg&name=large)
