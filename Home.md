@@ -112,3 +112,4 @@ Svg images:
 
 ### Image compression 
 [https://imageoptim.com/online](https://imageoptim.com/online)
+[https://github.com/MeFoDy/image-processor](https://github.com/MeFoDy/image-processor)
