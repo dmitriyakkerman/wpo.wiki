@@ -73,3 +73,6 @@ Preloading:
 For the visible part, create the skeleton (the thing as in the picture) and inline its styles in <style>.
 
 ![](https://pbs.twimg.com/media/Ew_QCCPWQAE0hon?format=jpg&name=small)
+
+If you use a skeleton rather than a spinner, then it seems to users that the page loads faster:
+[https://uxdesign.cc/what-you-should-know-about-skeleton-screens-a820c45a571a](https://uxdesign.cc/what-you-should-know-about-skeleton-screens-a820c45a571a)
