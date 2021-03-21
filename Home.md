@@ -109,3 +109,6 @@ Decoration images:
 
 Svg images:
 - role="img"
+
+### Image compression 
+[https://imageoptim.com/online](https://imageoptim.com/online)
