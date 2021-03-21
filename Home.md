@@ -68,6 +68,8 @@ About images:
 - specify width / height, so the browser will reserve space for pictures in advance
 - for content images - loading = "lazy" attribute ([https://caniuse.com/loading-lazy-attr](https://caniuse.com/loading-lazy-attr)) for native scrolling loading (polyfill: [https://github.com/mfranzke/loading-attribute-polyfill](https://github.com/mfranzke/loading-attribute-polyfill))
 
+## UX
+
 Preloading:
 
 For the visible part, create the skeleton (the thing as in the picture) and inline its styles in <style>.
@@ -93,3 +95,14 @@ Using rel = "preload" you can download and cache resources that will be needed s
 
 Guess.js is an experimental library that, based on Google analytics data, predicts which page the user will go to next, and dynamically makes a prerender / preload.
 [https://github.com/guess-js/guess](https://github.com/guess-js/guess)
+
+### img
+
+Content images
+- alt="My photo"
+
+Decoration images:
+- background-image
+- alt=""
+- role="presentation"
+- aria-hidden="true"
