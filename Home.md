@@ -79,3 +79,17 @@ If you use a skeleton rather than a spinner, then it seems to users that the pag
 
 ![](https://pbs.twimg.com/media/Ew_YYDrW8AAC3si?format=jpg&name=900x900)
 
+It is useful to study how users navigate the pages of your site and use this knowledge to preload resources. For example, from the main 80% go to registration, then you can download the resources in advance and render this page in the background.
+[https://caniuse.com/link-rel-prerender](https://caniuse.com/link-rel-prerender)
+
+![](https://pbs.twimg.com/media/ExAFwc4XAAASH_w?format=jpg&name=medium)
+
+You need to work carefully with rel = "prerender", as it speeds up the next page for some users by loading additional resources on the current one for everyone. It is not recommended to make more than one link with rel = "prerender" per page.
+
+Using rel = "preload" you can download and cache resources that will be needed soon. Unlike rel = "prerender", they will not be executed (only downloaded).
+[https://caniuse.com/link-rel-preload](https://caniuse.com/link-rel-preload)
+
+![](https://pbs.twimg.com/media/ExAIEbBWEAI_CEJ?format=jpg&name=medium)
+
+Guess.js is an experimental library that, based on Google analytics data, predicts which page the user will go to next, and dynamically makes a prerender / preload.
+[https://github.com/guess-js/guess](https://github.com/guess-js/guess)
