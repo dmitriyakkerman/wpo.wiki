@@ -119,3 +119,17 @@ Svg images:
 [https://habr.com/ru/company/yandex/blog/434130/](https://habr.com/ru/company/yandex/blog/434130/)
 [https://twitter.com/harlan_zw/status/1397928487739027462](https://twitter.com/harlan_zw/status/1397928487739027462)
 [https://web.dev/](https://web.dev/)
+
+## DEFERRING STYLESHEETS 
+
+<!-- Deferred stylesheet -->
+<link rel="preload" as="style" href="path/to/stylesheet.css" onload="this.onload=null;this.rel='stylesheet'">
+
+<!-- Fallback -->
+<noscript>
+  <link rel="stylesheet" href="path/to/stylesheet.css">
+</noscript>
+
+With link rel="preload" as="style" makes sure that the stylesheet file is requested asynchronously, while onload JavaScript handler makes sure that the file is loaded and processed by the browser after the HTML document has finished loading. Some cleanup is needed, so we need to set the onload to null to avoid this function running multiple times and causing unnecessary re-renders.
+
+This is exactly how Smashing Magazine handles its stylesheets. Each template (homepage, article categories, article pages, etc.) has a template-specific critical CSS inlined inside HTML style tag in the head element, and a deferred main.css stylesheet which contains all non-critical styles.
